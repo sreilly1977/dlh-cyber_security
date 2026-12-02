@@ -274,6 +274,7 @@ Setup guides and configuration files available in the repository for:
 - [`CIRCL - Luxembourg's cybersecurity response centre`](https://www.circl.lu/)
 - [`CERT - Cyber Emergency Response Community Luxembourg`](https://cert.lu/)
 - [`NC3 - Luxembourg Observatory of Threat Insights Exploited CVEs Phishing Activity`](https://observatory.nc3.lu/)
+- [`Infocrise - Official Lux government Crisis & Cyber Information`](https://infocrise.public.lu/en.html)
 
 ---
 
