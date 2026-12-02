@@ -272,6 +272,8 @@ Setup guides and configuration files available in the repository for:
 - [`CyberRange Luxembourg - Virtual live attack simulation`](https://www.cyber-range.lu/)
 - [`Open Threat Exchange  - Open-source threat intelligence`](https://otx.alienvault.com)
 - [`CIRCL - Luxembourg's cybersecurity response centre`](https://www.circl.lu/)
+- [`CERT - Cyber Emergency Response Community Luxembourg`](https://cert.lu/)
+- [`NC3 - Luxembourg Observatory of Threat Insights Exploited CVEs Phishing Activity`](https://observatory.nc3.lu/)
 
 ---
 
