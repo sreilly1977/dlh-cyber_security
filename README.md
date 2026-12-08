@@ -176,6 +176,7 @@ Practical security operations references for SOC analysts and incident response 
 | [`Open-Source_Security_Stack.md`](https://github.com/sreilly1977/dlh-cyber_security/blob/main/notes/Open-Source_Security_Stack.md) | Architecture blueprint for home lab security infrastructure |
 | [`Top_25_SPL_Queries.md`](https://github.com/sreilly1977/dlh-cyber_security/blob/main/notes/Top_25_SPL_Queries.md) | Commonly used Splunk SPL queries for threat detection |
 | [`Top_25_Wazuh_Queries.md`](https://github.com/sreilly1977/dlh-cyber_security/blob/main/notes/Top_25_Wazuh_Queries.md) | Wazuh rule queries and detection patterns |
+| [`Home_Lab_Threat_Model_and_Control_Mapping.md`](https://github.com/sreilly1977/dlh-cyber_security/blob/main/notes/Home_Lab_Threat_Model_and_Control_Mapping.md) | Threat model, control mapping, remediation findings, and documented risk acceptances for the home lab environment |
 | [`Flowchart.md`](https://github.com/sreilly1977/dlh-cyber_security/blob/main/notes/Flowchart.md) | Incident response workflow diagrams |
 | [`Security+ Security Architecture Domain Presentation.odp`](https://github.com/sreilly1977/dlh-cyber_security/blob/main/notes/Security+%20Security%20Architecture%20Domain%20Presentation.odp) | Slide deck for Security+ Domain 3 coverage |
 | [`Security Infra Project For CS Academy.odp`](https://github.com/sreilly1977/dlh-cyber_security/blob/main/notes/Security%20Infra%20Project%20For%20CS%20Academy.odp) | Complete infrastructure project presentation |
