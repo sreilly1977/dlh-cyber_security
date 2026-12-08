@@ -1,6 +1,6 @@
 # Home Lab Threat Model and Control Mapping
 
-**Author:** Stephen Reilly
+**Author:** S. Reilly
 
 **Date:** December 2026 (rev. 2.1)
 
